@@ -1,0 +1,45 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Foundry
+out/
+cache/
+broadcast/
+# Foundry deps only. Anchored: an unanchored "lib/" also ate app/src/lib.
+/lib/
+
+# Node
+node_modules/
+dist/
+.env
+.env.local
+
+# Editor / OS
+.DS_Store
+.fuse_hidden*
+
+# Analyser output (regenerate with `aderyn .`)
+report.md
+
+# Claude scratch, not part of the source
+docs/reference/
+docs/_to_delete/
+
+# Working docs and launch notes. Held back until after launch -- publishing
+# is one-way, adding them later is not. Delete these two lines to include.
+docs/
+
+# Handoffs and the decisions log. Same reason as docs/: the funding route
+# and a personal address live in here.
+claude/
+
+# Scratch output folders. These keep reappearing untracked AND unignored,
+# which is the dangerous combination: one `git add -A` publishes whatever
+# is in them to a public repo. Ignored by name so they cannot come back.
+# Currently holds banner PNGs; it has previously held the launch kit and
+# the handoffs. Put working files somewhere tracked, or leave them here.
+Claude outputs/
+claude-outputs/
+Claude Outputs/
+
+# Derived marketing assets (logo/banner exports for Dexscreener etc).
+# Generated from app/public/ sources, not sources themselves.
+dexscreener-assets/
